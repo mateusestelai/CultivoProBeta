@@ -1,0 +1,7 @@
+{
+  "name": "CultivoPro",
+  "description": "Gerenciamento inteligente de cultivo indoor de cannabis medicinal com monitoramento ambiental, diário de bordo e assistência via IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
